@@ -1,0 +1,2 @@
+Widgets in Tkinter can have different states that determine their interactivity and 
+appearance. Common widget states include normal, disabled, and active. 
